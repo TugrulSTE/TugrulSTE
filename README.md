@@ -2,11 +2,16 @@
 <h3 align="center">4th Year Student at Hacettepe University Computer Engineering</h3>
 
 - 🥇 **Embedded Systems & Computer Architecture** are the fields that I am most passionate about.
-- 🔭 I’m currently working on **STM32 / ESP32 Development, Edge AI & Image Inferencing Analysis, Inter-Core Communication, Petalinux**
 
-- 💬 I have hands-on experience with C++, Java, OOP principles. I developed applications with Spring Boot and Flutter, focusing on clean architecture and state management. My main focus was embedded systems, including **FreeRTOS**, MCU Bare Metal Development, **Bootloader development** on STM32 and **Rocket Competition Software for TEKNOFEST**
+- I’m a Computer Engineering student focused on connecting software with real-world hardware. My projects span FPGA design, embedded systems, edge AI, and full-stack applications, giving me experience across multiple layers of computing.
 
-- ⚡My goal is to build real-world embedded solutions that integrate hardware and software, especially in high-reliability domains.
+- 🔭 I’m especially interested in embedded systems and computer architecture. I’ve explored 8086-inspired processor and memory designs in Verilog, and built ESP32 and STM32 applications using peripherals, real-time tasks, and communication interfaces.
+
+- 🔭 Edge AI is another area I enjoy exploring. My work includes deploying and benchmarking vision models on microcontrollers and Jetson hardware, with attention to inference latency, memory constraints, quantization, and hardware-specific optimization.
+
+- 🔭 I’m also interested in dependable and secure connected systems. Projects involving CAN-bus intrusion detection, hardware-in-the-loop testing, and sensor filtering have helped me investigate how software behaves in dynamic, resource-constrained environments.
+
+- ⚡ My vision is to become an engineer who can reason across the full system—from algorithms and architecture to firmware and user-facing applications. I aim to build practical, efficient, and trustworthy technology, while continuing to learn through experimentation, measurement, and collaboration.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
